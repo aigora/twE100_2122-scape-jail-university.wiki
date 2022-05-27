@@ -6,7 +6,7 @@ Aquí hemos propuesto un juego de Scape Room, donde el usuario deberá pasar tod
 
 # **DESCRIPCIÓN DEL TRABAJO**
 
-Este programa consiste en superar unas pruebas de nivel, de las distintas modalidades académicas que se pueden presentar en forma de juego, para que aquellas personas que se quieran meter en la universidad.
+Este programa consiste en superar unas pruebas de nivel, de las distintas modalidades académicas que se pueden presentar en forma de juego, para que aquellas personas que se quieran meter en la universidad:
 
 1. Puedan tener una mejor capacidad de cálculo mental o percepción matemática (prueba de matemáticas).
 2. Puedan tener conocimientos de fórmulas físicas básicas y así como reacción de a preguntas trampas sencillas (prueba de física).

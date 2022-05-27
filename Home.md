@@ -23,39 +23,39 @@ También se han empleado diversos ficheros para almacenar información y no carg
  
 ##**Explicación de los archivos**
 
-###Prueba de biología
+###**Prueba de biología**
 Esta prueba consiste en el clásico juego del ahorcado. Consta de tres palabras posibles relacionadas con la temática de biología de las cuales sale una de forma aleatoria para ser resuelta. Al igual que en el resto de pruebas existen tres niveles de dificultad: fácil, medio y difícil. En el modo fácil el usuario tiene ocho intentos para resolver el ahorcado con la ventaja de que la palabra a descifrar tiene alguna o algunas letras descubiertas. El modo de dificultad media consta de las mismas oportunidades que el modo fácil con la diferencia de que todas las letras de la palabra están ocultas. Por último, el modo difícil será igual al medio pero con la mitad de intentos posibles, es decir, cuatro.
 **Funciones**: 
 1. Prototipo: 'void ahorcado(int a)'. Esta función recibe un numero entero que representa el número de fallos que lleva hechos el usuario y va dibujando la horca en función de los mismos. Es usada en los modos fácil y medio ya que en estos dos modos el número de fallos necesarios para que el dibujo del ahorcado se haya completado son los mismos (ocho).
 2. Prototipo: 'void ahorcadodif(int a)'. Realiza la misma tarea que la función anterior pero tan solo es usada en el modo difícil ya que el número de fallos necesarios para que se complete la horca es la mitad (cuatro).
 
-###Prueba de física
+###**Prueba de física**
 En esta prueba el usuario deberá responder a tres preguntas sobre esta temática. Cada pregunta consta con un banco con tres cuestiones posibles que salen aleatoriamente en cada una de las preguntas a responder. 
 **Funciones**:
 Las tres funciones empleadas en esta prueba son usadas para resolver algunas de las preguntas planteadas. Una de ellas resuelve un problema de tipo MRUA (prototipo: 'float posicion (float tiempo1, float tiempo2)'), otra para resolver una cuestión sobre la energía cinética (prototipo: 'float energia (float masa, float velocidad)') y la última resuelve un problema donde se calcula la fuerza necesaria para mover un cuerpo a cierta velocidad (protoripo: 'float fuerza (float masa2, float aceleracion)').
 
-###Prueba de matemáticas
+###**Prueba de matemáticas**
 La prueba de matemáticas consiste en la resolución de un sudoku de dimensiones 9x9. Hemos desarrollado tres sudokus posibles de los cuales le saldrá aleatoriamente uno al usuario. Las tres dificultades de esta prueba se diferencian en el número de intentos con los que el usuario cuenta para resolverlo, siendo 10 en el modo fácil, 5 en el medio y 3 en el difícil. En esta prueba, además, se han usado ficheros para representar cada sudoku.
 **Funciones**
 1. Prototipo: 'int zeros(int sudoku[9][9], int fila, int columna, int V)'. Esta función mete en el sudoku los ceros que el usuario debe completar con números del 1 al 9.
 2. Prototipo: 'void imprimir_matriz(int sudoku[9][9], int fila, int columna, int V)'. Esta función es la encargada de de dibujar el sudoku que el usuario debe rellenar. Al igual que en la función anterior recibe un número entero aleatorio entre 1 y 3 (int V) para seleccionar el sudoku a resolver.
 
-###Prueba de recreo
+###**Prueba de recreo**
 En la prueba de recreo se deberá ganar en el clásico juego de mesa hundir la flota aun que no tal y como lo conocemos. No es un juego de uno contra uno al uso, sino que al usuario se le presenta un mapa de 5x5 casillas donde tendrá que localizar los barcos ocultos(7 casillas contienen barco).Al igual que en el sudoku, las tres dificultades se diferencian en el número de intentos de los que goza el usuario para resolver el mapa: modo fácil, 20 intentos; medio, 15 y difícil, 10.
 **Funciones**
 1. Prototipo: 'int casillero(int fila, int columna)'. Esta función contiene los tres posibles mapas solución los cuales están almacenados en una matriz y comprueba si en la casilla seleccionada por el usuario (fila y columna) hay o no un barco. Si en la casilla seleccionada hay barco la función devuelve un 1, en el caso contrario un 0.
 2. Prototipo: 'void numeroscasillero(int t[5][5], int x, int y)'. Esta función es la encargada de dibujar el mapa que se presentará primeramente como un tablero lleno de ceros y de modificarlo en función de si el usuario ha alcanzado un barco o ha fallado.
 
-###Prueba de Dibujo
+###**Prueba de Dibujo**
 Para superar la prueba de dibujo el usuario deberá resolver una sopa de letras la cual contiene palabras relacionadas con la temática de dibujo técnico. Al igual que la mayoría de nuestras pruebas existen tres sopas posibles que al usuario le pueden salir. El usuario recibirá una serie de definiciones que corresponden a cada palabra de la sopa. El nivel de dificultad hará variar la cantidad de intentos con los que el usuario dispone: fácil (10), medio(5) y difícil(3).
 **Funciones**
 1. Prototipo: 'void crucigrama(int n)'. Esta función representa las definiciones de las palabras de la sopa, las cuales están guardadas en diferentes ficheros "Dibujo1.txt", "Dibujo2.txt" y "Dibujo3.txt".
 2. Prototipo: 'void dibujo(int n)'. Esta función dibuja la sopa de letras en cuestión. El entero "n" que recibe, al igual que la función anterior es el que selecciona cuál de las tres sopas es la que se ha de resolver.
 3. Prototipo: 'int comprueba(int n, int numerodib, char const *word)'. Esta función es la encargada de comprobar que la palabra introducida por el usuario está contenida dentro de la sopa.
 
-###Archivo menú
+###**Archivo menú**
 Esta parte del programa se encarga de preguntarle al usuario una serie de datos relacionados con el jugador o jugadores. Estos son: nombre del equipo, número de integrantes del equipo y datos de cada jugador. Estos datos son guardados en un fichero llamado "Misdatos.txt". Para almacenar los datos de cada jugador se emplea una estructura donde se guardan su nombre, apellidos, edad y ocupación (estudio, trabajo o ninguna).
 
-###Archivo principal
+###**Archivo principal**
 En esta parte del programa es en la que desarrollan cada una de las pruebas del scaperoom. Comienza preguntando al usuario el grado de dificultad en el que quiere jugar (int modo) además de si quiere seleccionar la opción de "randomizarlo", es decir, que le salga cada prueba en orden aleatorio. Antes de la función main están los prototipos de cada prueba (Ejemplo: int pruebaFisica(int modo)) y dentro de esta es donde se comprueba el estado de cada una de ellas, es decir, si se han conseguido o no las llaves y por tanto, si se ha "escapado" o no de la sala de Scape Jail Uiversity.
 
